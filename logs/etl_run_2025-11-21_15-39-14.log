@@ -1,0 +1,34 @@
+2025-11-21 15:39:14,950 - INFO - main - Starting ETL Project
+2025-11-21 15:39:14,950 - INFO - extract_knmi - Starting extraction for stations [240, 260, 270, 280] from 2023-01-01 to 2024-12-31
+2025-11-21 15:39:14,952 - INFO - extract_knmi - Requesting data for station 240 from URL: https://www.daggegevens.knmi.nl/klimatologie/uurgegevens?stns=240&start=20230101&end=20241231
+2025-11-21 15:39:17,424 - INFO - extract_knmi - Saved raw CSV file to data/raw/240_2023-01-01_2024-12-31.csv
+2025-11-21 15:39:17,476 - INFO - extract_knmi - Read raw CSV into dataframe for station 240, shape: (17544, 25)
+2025-11-21 15:39:17,494 - INFO - extract_knmi - Requesting data for station 260 from URL: https://www.daggegevens.knmi.nl/klimatologie/uurgegevens?stns=260&start=20230101&end=20241231
+2025-11-21 15:39:19,977 - INFO - extract_knmi - Saved raw CSV file to data/raw/260_2023-01-01_2024-12-31.csv
+2025-11-21 15:39:20,035 - INFO - extract_knmi - Read raw CSV into dataframe for station 260, shape: (17544, 25)
+2025-11-21 15:39:20,039 - INFO - extract_knmi - Requesting data for station 270 from URL: https://www.daggegevens.knmi.nl/klimatologie/uurgegevens?stns=270&start=20230101&end=20241231
+2025-11-21 15:39:22,542 - INFO - extract_knmi - Saved raw CSV file to data/raw/270_2023-01-01_2024-12-31.csv
+2025-11-21 15:39:22,591 - INFO - extract_knmi - Read raw CSV into dataframe for station 270, shape: (17544, 25)
+2025-11-21 15:39:22,595 - INFO - extract_knmi - Requesting data for station 280 from URL: https://www.daggegevens.knmi.nl/klimatologie/uurgegevens?stns=280&start=20230101&end=20241231
+2025-11-21 15:39:25,258 - INFO - extract_knmi - Saved raw CSV file to data/raw/280_2023-01-01_2024-12-31.csv
+2025-11-21 15:39:25,315 - INFO - extract_knmi - Read raw CSV into dataframe for station 280, shape: (17544, 25)
+2025-11-21 15:39:25,321 - INFO - extract_knmi - Extraction complete. Final dataframe shape: (70176, 25)
+2025-11-21 15:39:25,341 - INFO - transform_data - Starting transformation step
+2025-11-21 15:39:25,341 - INFO - transform_data - Input dataframe shape: (70176, 25)
+2025-11-21 15:39:25,342 - INFO - transform_data - Columns renamed successfully
+2025-11-21 15:39:25,363 - INFO - transform_data - Datetime column created successfully
+2025-11-21 15:39:25,372 - INFO - transform_data - Datetime set as index & Date/Hour columns dropped
+2025-11-21 15:39:25,395 - INFO - transform_data - Spell computations completed for iteration of 240 for Wetspell 
+2025-11-21 15:39:25,404 - INFO - transform_data - Spell computations completed for iteration of 240 for Dryspell 
+2025-11-21 15:39:25,419 - INFO - transform_data - Spell computations completed for iteration of 260 for Wetspell 
+2025-11-21 15:39:25,428 - INFO - transform_data - Spell computations completed for iteration of 260 for Dryspell 
+2025-11-21 15:39:25,445 - INFO - transform_data - Spell computations completed for iteration of 270 for Wetspell 
+2025-11-21 15:39:25,454 - INFO - transform_data - Spell computations completed for iteration of 270 for Dryspell 
+2025-11-21 15:39:25,469 - INFO - transform_data - Spell computations completed for iteration of 280 for Wetspell 
+2025-11-21 15:39:25,476 - INFO - transform_data - Spell computations completed for iteration of 280 for Dryspell 
+2025-11-21 15:39:25,674 - INFO - transform_data - station 240 csv successfully in processed folder
+2025-11-21 15:39:25,857 - INFO - transform_data - station 260 csv successfully in processed folder
+2025-11-21 15:39:26,036 - INFO - transform_data - station 270 csv successfully in processed folder
+2025-11-21 15:39:26,238 - INFO - transform_data - station 280 csv successfully in processed folder
+2025-11-21 15:39:26,239 - INFO - transform_data - Transformation complete. Output dataframe shape: (70176, 4)
+2025-11-21 15:39:26,439 - INFO - main - Extraction and tranformation successful

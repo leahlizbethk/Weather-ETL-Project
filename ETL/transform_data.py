@@ -111,11 +111,13 @@ def transform_data(df_final: pd.DataFrame, station_id: list, start_date: str, en
             output_file=f"data/processed/{i}_{start_date}_{end_date}.csv"
             temp_df.to_csv(output_file)
             logger.info(f"station {i} csv successfully in processed folder")
-        # temp=temp_df.loc[temp_df['Station_Id'] == station_id[0],['Station_Id',"Rolling_Mean"]]
+        
         logger.info(f"Transformation complete. Output dataframe shape: {temp_df.shape}")
     except Exception as e:
             logger.exception(f"Error while Doing Transformation : {e}")
-            raise e   
+            raise e 
+    outputfile=f"Data/Processed/knmi_cleaned.csv" 
+    temp_df.to_csv(outputfile)  
     return temp_df
 
 
